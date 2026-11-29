@@ -208,10 +208,12 @@ FAQS = {
     "dias-para-navidad": [
         ("¿Qué día se cuenta como Navidad?", "El 25 de diciembre."),
         ("¿Se actualiza solo el número de días?", "Sí. Se calcula en tu navegador con la fecha de hoy cada vez que abres la página."),
+        ("¿Cuenta el día de hoy?", "La cuenta es hasta el 25 de diciembre; si hoy es 25, el resultado es cero. Si ya ha pasado, calcula los días hasta la Navidad del año siguiente."),
     ],
     "numero-de-semana": [
         ("¿Qué es el número de semana ISO?", "Es la numeración estándar ISO 8601: las semanas empiezan en lunes y la semana 1 es la que contiene el primer jueves del año."),
         ("¿Cuántas semanas tiene un año?", "52 o 53, según el año."),
+        ("¿Por qué a veces el 1 de enero cae en la semana 52 o 53?", "Porque en ISO 8601 la semana 1 es la que contiene el primer jueves del año. Los primeros días de enero pueden pertenecer a la última semana del año anterior."),
     ],
     "calculadora-horas-trabajadas": [
         ("¿Cómo se calculan las horas trabajadas?", "Se resta la hora de entrada a la de salida y se descuentan los descansos no remunerados."),
@@ -230,14 +232,17 @@ FAQS = {
     "contador-caracteres-redes": [
         ("¿Cuántos caracteres admite cada red social?", "Varía según la plataforma y cambia con el tiempo. Comprueba el límite vigente en la propia red antes de publicar."),
         ("¿Cuentan los espacios y los emojis?", "Los espacios cuentan como caracteres. Los emojis pueden contar como más de uno según la plataforma."),
+        ("¿Se guarda lo que escribo?", "No. El recuento se hace en tu navegador y el texto no se envía a ningún servidor."),
     ],
     "contador-palabras": [
         ("¿Cómo cuenta las palabras?", "Separa el texto por espacios y saltos de línea."),
         ("¿Se guarda mi texto?", "No. El recuento se hace en tu navegador y el texto no se envía a ningún servidor."),
+        ("¿Cuenta también los caracteres?", "Sí, además de las palabras muestra el número de caracteres, útil para respetar límites de texto."),
     ],
     "conversor-unidades": [
         ("¿Qué unidades puedo convertir?", "Las de longitud, peso, volumen y otras magnitudes habituales que ofrece la herramienta."),
         ("¿Es exacto el resultado?", "Usa factores de conversión estándar y redondea el resultado para facilitar la lectura."),
+        ("¿Puedo convertir en los dos sentidos?", "Sí. Cambia la unidad de origen y la de destino y el resultado se recalcula al instante."),
     ],
     "conversor-zonas-horarias": [
         ("¿Tiene en cuenta el cambio de hora de verano?", "Sí, el cálculo usa las reglas de zonas horarias de tu navegador, que incluyen el horario de verano."),
@@ -250,6 +255,7 @@ FAQS = {
     "coste-viaje-gasolina": [
         ("¿Cómo se calcula el coste de un viaje en coche?", "Se multiplican los kilómetros por el consumo (l/100 km) dividido entre 100 y por el precio del litro."),
         ("¿Incluye peajes o desgaste?", "No. Solo calcula el combustible; los peajes, aparcamiento y mantenimiento se suman aparte."),
+        ("¿Cómo divido el coste entre varios pasajeros?", "Divide el coste total del combustible entre el número de personas que viajan. Los peajes y el desgaste se pueden repartir igual."),
     ],
     "cuanto-tardo-en-pagar-un-prestamo": [
         ("¿Cómo se calcula el tiempo para pagar un préstamo?", "A partir del capital, el interés y la cuota que puedes pagar al mes se obtiene el número de cuotas necesarias."),
@@ -273,10 +279,12 @@ FAQS = {
     "sorteo-aleatorio": [
         ("¿Cómo funciona el sorteo?", "Elige al azar entre los nombres o elementos que introduzcas."),
         ("¿Es válido para sorteos con premios?", "Para sorteos públicos o con premios conviene seguir la normativa aplicable y las bases del sorteo."),
+        ("¿Puede salir repetido un nombre?", "Solo si lo has escrito más de una vez en la lista. Cada elemento introducido tiene la misma probabilidad de salir."),
     ],
     "sumar-dias-a-fecha": [
         ("¿Cómo sumo o resto días a una fecha?", "Indica la fecha de partida y el número de días; usa un valor negativo para restar."),
         ("¿Cuenta los días laborables?", "No, cuenta días naturales."),
+        ("¿Tiene en cuenta los años bisiestos?", "Sí. El cálculo usa el calendario real, así que los meses de distinta duración y el 29 de febrero se tratan correctamente."),
     ],
     "calculadora-calorias-tmb": [
         ("¿Qué es el metabolismo basal?", "Son las calorías que tu cuerpo gasta en reposo para mantener funciones vitales como respirar o la circulación."),
