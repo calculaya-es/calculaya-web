@@ -223,6 +223,7 @@ FAQS = {
     "calculadora-nota-acceso-universidad": [
         ("¿Cómo se calcula la nota de acceso?", "Se combina la nota media del bachillerato y la de la fase general de la prueba de acceso, con la ponderación que establece la normativa vigente."),
         ("¿Es una cifra oficial?", "No, es una estimación orientativa. La nota oficial la publica tu universidad o comunidad autónoma."),
+        ("¿Qué nota mínima necesito en la prueba de acceso?", "Un 4 sobre 10 en la fase de acceso. Si no la alcanzas, la herramienta lo avisa en lugar de mostrar una nota de acceso."),
     ],
     "calculadora-pintura": [
         ("¿Cuánta pintura necesito para una habitación?", "Calcula la superficie de paredes (y techo si procede) y divídela entre el rendimiento por litro indicado en el bote, normalmente 8-12 m²/l."),
@@ -247,10 +248,12 @@ FAQS = {
     "conversor-zonas-horarias": [
         ("¿Tiene en cuenta el cambio de hora de verano?", "Sí, el cálculo usa las reglas de zonas horarias de tu navegador, que incluyen el horario de verano."),
         ("¿Qué diferencia hay entre España peninsular y Canarias?", "Canarias va una hora por detrás de la península durante todo el año."),
+        ("¿Por qué a veces la diferencia horaria con otro país cambia unas semanas?", "Porque los países cambian al horario de verano en fechas distintas. Entre España y EE. UU., por ejemplo, la diferencia varía durante unas semanas en marzo y octubre/noviembre."),
     ],
     "convertidor-mayusculas": [
         ("¿Qué formatos admite?", "Convierte el texto a MAYÚSCULAS, minúsculas y otros estilos de capitalización."),
         ("¿Se guarda mi texto?", "No. La conversión se hace en tu navegador."),
+        ("¿Qué diferencia hay entre «Tipo Título» y «Tipo frase»?", "Tipo Título pone en mayúscula la primera letra de cada palabra. Tipo frase solo la de la primera palabra de cada oración, como en un texto normal."),
     ],
     "coste-viaje-gasolina": [
         ("¿Cómo se calcula el coste de un viaje en coche?", "Se multiplican los kilómetros por el consumo (l/100 km) dividido entre 100 y por el precio del litro."),
@@ -265,6 +268,7 @@ FAQS = {
     "lanzar-dado-moneda": [
         ("¿Son aleatorios los lanzamientos?", "Usan números pseudoaleatorios del navegador, suficientes para juegos y decisiones cotidianas."),
         ("¿Qué probabilidad tiene cada resultado?", "En una moneda, 50 % cada cara; en un dado de seis caras, un 16,7 % cada número."),
+        ("¿Puedo tirar varios dados a la vez?", "Sí. Puedes elegir de 1 a 6 dados y se lanzan todos a la vez, mostrando el resultado de cada uno."),
     ],
     "numero-aleatorio": [
         ("¿Puedo elegir el rango?", "Sí, indica el mínimo y el máximo y se generará un número entre ambos."),
