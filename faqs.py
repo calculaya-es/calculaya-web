@@ -4,6 +4,7 @@ FAQS = {
         ("¿Qué tipos de IVA hay en España?", "El tipo general es el 21%, el reducido el 10% y el superreducido el 4%. Algunos productos y servicios básicos tienen tipos reducidos."),
         ("¿Cómo se quita el IVA a un precio?", "Se divide el precio final entre 1,21 si el IVA es del 21%. Por ejemplo, 121 € con IVA son 100 € sin IVA."),
         ("¿Cómo se añade el IVA a un precio?", "Se multiplica el precio sin IVA por 1,21 para el 21%, por 1,10 para el 10% y por 1,04 para el 4%."),
+        ('¿Qué productos tienen IVA reducido o superreducido?', 'En España, alimentos básicos como pan, leche, huevos, frutas y verduras tienen IVA superreducido del 4%, y el transporte de viajeros o la hostelería suelen aplicar el 10%. Conviene consultar la lista oficial de la Agencia Tributaria, porque los tipos pueden cambiar.'),
     ],
     "calculadora-hipoteca": [
         ("¿Cómo se calcula la cuota de una hipoteca?", "Con la fórmula de amortización francesa: cuota = capital × i / (1 − (1 + i)^−n), donde i es el interés mensual y n el número de cuotas."),
@@ -14,6 +15,7 @@ FAQS = {
         ("¿Cómo calculo la cuota de un préstamo personal?", "Introduce el importe, el interés anual (TIN) y el plazo en meses. La calculadora aplica cuota constante con amortización francesa."),
         ("¿Qué es mejor, reducir cuota o plazo?", "Reducir el plazo ahorra más intereses; reducir la cuota alivia tu mes a mes. Depende de tu situación."),
         ("¿Es lo mismo TIN que TAE?", "No. La TAE incluye además las comisiones y es la cifra adecuada para comparar ofertas."),
+        ('¿Qué diferencia hay entre TIN y TAE?', 'El TIN es el interés nominal que se aplica al préstamo. La TAE incluye además comisiones y gastos y la frecuencia de pago, por lo que permite comparar mejor ofertas distintas.'),
     ],
     "calcular-letra-dni": [
         ("¿Cómo se calcula la letra del DNI?", "Se divide el número entre 23 y el resto indica la letra en la serie TRWAGMYFPDXBNJZSQVHLCKE."),
@@ -34,6 +36,7 @@ FAQS = {
         ("¿Qué es el IMC?", "El índice de masa corporal relaciona tu peso con tu altura: peso (kg) dividido entre altura (m) al cuadrado."),
         ("¿Qué IMC se considera normal?", "Según la OMS, entre 18,5 y 24,9."),
         ("¿Es fiable el IMC?", "Es solo un indicador general: no distingue entre músculo y grasa. Consulta a un profesional sanitario para valorar tu salud."),
+        ('¿Cuáles son los rangos del IMC según la OMS?', 'Por debajo de 18,5 es bajo peso, de 18,5 a 24,9 peso normal, de 25 a 29,9 sobrepeso y a partir de 30 obesidad. Es un indicador orientativo que no distingue entre masa muscular y grasa.'),
     ],
     "calculadora-interes-compuesto": [
         ("¿Qué es el interés compuesto?", "Es el que se calcula sobre el capital más los intereses ya generados, por lo que el dinero crece cada vez más rápido."),
@@ -50,6 +53,7 @@ FAQS = {
         ("¿Cómo calculo el 15% de una cantidad?", "Multiplica la cantidad por 15 y divide entre 100. El 15% de 200 es 30."),
         ("¿Cómo calculo una variación porcentual?", "Resta el valor inicial al final, divide entre el inicial y multiplica por 100."),
         ("¿Cómo calculo qué porcentaje es una cantidad de otra?", "Divide la parte entre el total y multiplica por 100. Por ejemplo, 30 de 200 es (30 / 200) × 100 = 15%."),
+        ('¿Cómo calculo qué porcentaje es un número de otro?', 'Divide el número entre el total y multiplica por 100. Por ejemplo, 30 sobre 120 es 30 / 120 × 100 = 25%.'),
     ],
     "calculadora-edad": [
         ("¿Cómo se calcula la edad exacta?", "Se restan años, meses y días entre tu fecha de nacimiento y hoy, ajustando por la duración real de cada mes."),
